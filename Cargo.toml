@@ -10,7 +10,7 @@ version = "0.1.1"
 edition = "2021"
 
 [dependencies]
-configcat = "0.1"
+configcat = { version = "0.1", default-features = false, git = "https://github.com/nimblerobotics/configcat-rust-sdk.git", branch = "nimble-main" }
 open-feature = { version = "0.2", features = ["serde_json"] }
 async-trait = "0.1"
 serde_json = "1.0"
